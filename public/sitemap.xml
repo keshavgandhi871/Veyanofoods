@@ -68,9 +68,15 @@
   </url>
   <url>
     <loc>https://veyano.in/blog</loc>
-    <lastmod>2026-08-29</lastmod>
+    <lastmod>2026-08-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://veyano.in/blog-post.html?slug=resistant-starch-type-2-colonocyte-health-butyrate-makhana</loc>
+    <lastmod>2026-08-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://veyano.in/blog-post.html?slug=garlic-onion-blood-pressure-allicin-nitric-oxide-makhana</loc>
