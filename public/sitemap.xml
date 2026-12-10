@@ -68,9 +68,15 @@
   </url>
   <url>
     <loc>https://veyano.in/blog</loc>
-    <lastmod>2026-08-30</lastmod>
+    <lastmod>2026-08-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://veyano.in/blog-post.html?slug=soaked-dry-fruits-benefits-cold-maceration-makhana</loc>
+    <lastmod>2026-08-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://veyano.in/blog-post.html?slug=resistant-starch-type-2-colonocyte-health-butyrate-makhana</loc>
